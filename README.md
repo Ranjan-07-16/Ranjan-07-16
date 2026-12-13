@@ -12,7 +12,7 @@
   <a href="https://leetcode.com/u/YOUR-HANDLE"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
   -->
 </p>
-
+![Profile Views](https://komarev.com/ghpvc/?username=Ranjan-07-16&label=Profile%20Views&color=0e75b6&style=flat&v=1)
 ---
 
 ### 🛠️ Tech Stack
