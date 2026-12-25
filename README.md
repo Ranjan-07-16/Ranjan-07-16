@@ -46,12 +46,4 @@
 
 ---
 
-## 🙋🏼‍♂️ About Me
 
-```yaml
-Name: Kirit Ranjan
-Expertise: Full Stack Developer | AI/ML Undergrad
-```
-<!-- <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ranjan-07-16&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p> -->
